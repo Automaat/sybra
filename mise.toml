@@ -1,5 +1,5 @@
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 node = "24"
 hadolint = "2.15.1"
 golangci-lint = "2.15.0"
@@ -163,5 +163,5 @@ description = "Long-running soak scenario with heap/goroutine profiles for leak 
 # the 12 CI jobs that never use it.
 [tasks."smoke:k3d"]
 description = "k3d smoke for the Kubernetes agent-Job runner (fake provider, no API keys)"
-tools = { k3d = "5.9.0", kubectl = "1.37.2" }
+tools = { k3d = "5.9.0", kubectl = "1.37.4" }
 run = "scripts/smoke-k3d.sh"
